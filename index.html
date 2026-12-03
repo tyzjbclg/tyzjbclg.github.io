@@ -1,21 +1,208 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Junhao Zhu | Robotics & Embodied AI</title>
-<meta name="description" content="Junhao Zhu, PhD student at East China Normal University. Research in robotics, embodied AI, vision-language-action models, and reinforcement learning.">
-<style>
-:root{--ink:#20312f;--muted:#687471;--accent:#27695b;--line:#dfe5df;--paper:#f8f9f5}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #c09952;outline-offset:5px}.wrap{max-width:1020px;margin:auto;padding:0 44px}header{border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;min-height:84px;gap:20px}.brand{font-weight:700;letter-spacing:.03em;color:var(--ink)}.links{display:flex;gap:27px;font-size:13px}.hero{display:grid;grid-template-columns:1fr 240px;gap:72px;align-items:center;padding:72px 0 64px}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.17em;color:var(--accent);text-transform:uppercase;margin:0 0 12px}h1{font-family:Georgia,serif;font-size:56px;font-weight:400;letter-spacing:-.04em;line-height:1.1;margin:0 0 20px}.position{font-size:17px;margin:0 0 20px}.position span{display:block;color:var(--muted);font-size:15px}.intro{max-width:550px;color:#52615d;margin:0 0 25px}.contacts{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-block;border:1px solid #c6d4cc;padding:7px 17px;border-radius:5px;font-size:13px;font-weight:600}.button.primary{background:var(--accent);color:white;border-color:var(--accent)}.portrait{width:240px;height:290px;object-fit:cover;object-position:center 42%;border-radius:8px;display:block;box-shadow:12px 12px 0 #e7ece4}.section{display:grid;grid-template-columns:175px 1fr;gap:40px;border-top:1px solid var(--line);padding:34px 0}.section h2{font-size:15px;font-weight:650;margin:3px 0;line-height:1.5}.section p{margin:0}.topics{display:flex;flex-wrap:wrap;gap:10px}.topic{border:1px solid #dbe3dc;border-radius:4px;padding:6px 12px;font-size:13px;background:#fff}.pub{border-left:3px solid var(--accent);padding:0 0 0 22px}.pubmeta{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.06em;margin-bottom:13px}.venue{background:#e3eee7;color:#255f4c;padding:3px 8px;border-radius:3px;font-weight:700}.status{color:var(--muted)}h3{font:500 23px/1.4 Georgia,serif;margin:0 0 10px;letter-spacing:-.015em}.author{font-size:14px;margin-bottom:15px!important}.author span{color:var(--muted)}.abstract{color:#5a6863;font-size:14px;line-height:1.85}.education{display:flex;justify-content:space-between;gap:20px}.education strong{font-size:15px}.education p{font-size:14px;color:var(--muted)}.date{font-size:12px;color:var(--muted);white-space:nowrap;padding-top:3px}footer{border-top:1px solid var(--line);padding:24px 0 34px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:16px}.empty{min-height:16px} .skip{position:absolute;left:15px;top:-80px;background:white;padding:10px}.skip:focus{top:8px}@media(max-width:700px){.wrap{padding:0 24px}nav{min-height:72px}.links{gap:15px;font-size:12px}.hero{grid-template-columns:1fr;gap:32px;padding:38px 0}.photo{grid-row:1}.portrait{width:150px;height:182px;box-shadow:8px 8px 0 #e7ece4}h1{font-size:43px}.hero .intro{font-size:15px}.section{grid-template-columns:1fr;gap:18px;padding:27px 0}.section h2{font-size:14px}.education{display:block}.date{display:block;margin-top:8px}h3{font-size:22px}.pub{padding-left:17px}footer{font-size:11px}.brand{font-size:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9fafc">
+  <title>Junhao Zhu | Robotics &amp; Embodied AI</title>
+  <meta name="description" content="Junhao Zhu, PhD student at East China Normal University. Research in robotics, embodied AI, vision-language-action models, and reinforcement learning.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17283e;
+      --body: #3e5064;
+      --blue: #24579f;
+      --rule: #d1dbe6;
+      --paper: #f9fafc;
+      --serif: Georgia, "Times New Roman", serif;
+      font: 100%/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body { margin: 0; color: var(--ink); background: var(--paper); }
+    .wrap { width: min(71rem, 100% - 6rem); margin-inline: auto; }
+    a { color: var(--blue); text-underline-offset: .24em; }
+    a:focus-visible { outline: 3px solid #b96c21; outline-offset: 4px; }
+    h1, h2, h3, p, ul, figure { margin: 0; }
+    .skip { position: absolute; left: 1rem; top: -6rem; z-index: 2; background: white; padding: .65rem; }
+    .skip:focus { top: .5rem; }
+    .topbar { border-bottom: 1px solid var(--rule); background: #fff; }
+    nav, .navlinks, .brand, .actions, .label, .paper-meta { display: flex; align-items: center; }
+    nav { min-height: 4.5rem; justify-content: space-between; gap: 1rem; }
+    .brand { gap: .7rem; font-weight: 700; letter-spacing: -.025em; }
+    .brand, .navlinks a { color: var(--ink); text-decoration: none; }
+    .monogram {
+      display: grid; place-items: center; width: 2rem; height: 2rem;
+      background: var(--ink); color: white; border-radius: 50%;
+      font: italic 1.05rem var(--serif); letter-spacing: -.12em; padding-right: .12em;
+    }
+    .navlinks { flex-wrap: wrap; gap: clamp(1rem, 2.6vw, 2.1rem); font-size: .88rem; }
+    .navlinks a { padding-block: .55rem; }
+    .navlinks a:hover, .brand:hover { color: var(--blue); text-decoration: underline; }
+    .hero {
+      background: linear-gradient(108deg, #f3f6fc 10%, #e9f0fa 69%, #dce8fa);
+      border-bottom: 1px solid #cbd8e9;
+    }
+    .profile {
+      display: grid; grid-template-columns: minmax(0, 1fr) clamp(14rem, 23vw, 17.75rem);
+      align-items: center; column-gap: clamp(2rem, 8vw, 8rem);
+      padding: clamp(2.8rem, 5.8vw, 5.6rem) 1rem clamp(2.8rem, 5.8vw, 5.6rem) 0;
+    }
+    .label { gap: .65rem; color: var(--blue); font-size: .75rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .label::before { content: ""; width: 1.7rem; height: 2px; background: currentColor; }
+    h1 { font-size: clamp(3.5rem, 6.4vw, 5.65rem); line-height: 1.08; letter-spacing: -.052em; font-weight: 640; margin: .65rem 0 .9rem; }
+    .position { font-size: clamp(1rem, 1.65vw, 1.23rem); font-weight: 550; }
+    .institute { color: var(--body); font-size: .99rem; margin-top: .1rem; }
+    .intro { max-width: 36rem; margin-top: 1.05rem; color: var(--body); }
+    .actions { gap: 1.4rem; flex-wrap: wrap; margin-top: 1.5rem; font-size: .89rem; font-weight: 650; }
+    .email { display: inline-flex; align-items: center; padding: .53rem 1.06rem; border-radius: .3rem; color: white; background: var(--ink); text-decoration: none; }
+    .email:hover { background: var(--blue); }
+    .portrait {
+      justify-self: end; width: 100%; margin: 0; position: relative; isolation: isolate;
+      border: .4rem solid white; border-radius: .3rem; background: white;
+    }
+    .portrait::before {
+      content: ""; position: absolute; z-index: -1; inset: .45rem -.95rem -.95rem .45rem;
+      border: 1px solid #93aac9; border-radius: .18rem;
+    }
+    .portrait img { width: 100%; aspect-ratio: 4 / 4.65; height: auto; display: block; object-fit: cover; object-position: 50% 46%; }
+    .content { display: grid; grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr); gap: clamp(3rem, 7vw, 6rem); padding-block: clamp(2.5rem, 4.5vw, 4.25rem); }
+    .sidebar { padding-right: clamp(.5rem, 2vw, 2rem); border-right: 1px solid var(--rule); }
+    .sidebar section + section { margin-top: 2.25rem; }
+    .sidebar h2 { margin-bottom: 1rem; font-size: .83rem; color: var(--blue); font-weight: 700; letter-spacing: .06em; }
+    .school { display: block; font-size: 1.07rem; line-height: 1.4; }
+    .degree, .date { color: var(--body); font-size: .9rem; }
+    .degree { margin-block: .35rem .55rem; }
+    .date { font-variant-numeric: tabular-nums; }
+    .interests { list-style: none; padding: 0; }
+    .interests li { position: relative; padding-left: .9rem; margin-top: .5rem; color: var(--body); font-size: .92rem; }
+    .interests li::before { content: ""; width: .32rem; height: .32rem; background: #7897bf; position: absolute; top: .6rem; left: 0; }
+    .work section + section { margin-top: 2.45rem; }
+    .work h2 {
+      border-bottom: 1px solid #aebed2; padding-bottom: .65rem; margin-bottom: 1.25rem;
+      font-size: clamp(1.4rem, 2.3vw, 1.75rem); line-height: 1.25; letter-spacing: -.035em; font-weight: 610;
+    }
+    .paper-meta { gap: .7rem; color: #47586d; font-size: .82rem; font-weight: 550; }
+    .venue { color: #214d85; background: #e5edf9; padding: .16rem .55rem; border-radius: .18rem; font-weight: 700; }
+    .paper h3 { font: 500 clamp(1.65rem, 2.65vw, 2.15rem)/1.2 var(--serif); letter-spacing: -.035em; margin: .7rem 0 .48rem; }
+    .byline { color: var(--body); font-size: .9rem; }
+    .byline strong { color: var(--ink); }
+    .abstract, .project p { color: var(--body); font-size: .99rem; line-height: 1.7; }
+    .abstract { margin-top: .85rem; }
+    .project { border: 1px solid var(--rule); border-top: 3px solid #5379a8; border-radius: .28rem; padding: clamp(1rem, 2.5vw, 1.6rem); background: #fff; }
+    .project h3 { font-size: 1.5rem; line-height: 1.3; letter-spacing: -.035em; }
+    .project .subtitle { margin: .2rem 0 1.1rem; color: #435777; font-size: .95rem; }
+    .project ul { list-style: none; padding: 0; }
+    .project li + li { margin-top: 1rem; }
+    .project strong { display: block; margin-bottom: .1rem; font-size: .96rem; }
+    footer { border-top: 1px solid var(--rule); padding-block: 1.35rem; color: var(--body); font-size: .83rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 1rem; }
+    @media (max-width: 53rem) {
+      .wrap { width: min(100% - 3.5rem, 71rem); }
+      .content { grid-template-columns: minmax(10rem, 12rem) minmax(0, 1fr); gap: 2rem; }
+    }
+    @media (max-width: 40rem) {
+      .wrap { width: calc(100% - 2.5rem); }
+      nav { min-height: 3.65rem; }
+      .brand { font-size: .94rem; }
+      .navlinks { gap: .85rem; font-size: .8rem; }
+      .profile { grid-template-columns: minmax(0, 1fr) minmax(4.3rem, 22vw); column-gap: 1rem; row-gap: 1rem; padding: 2rem 0; }
+      .profile-copy { display: contents; }
+      .identity { grid-column: 1; }
+      .portrait { grid-column: 2; grid-row: 1; width: 100%; align-self: start; border-width: .2rem; }
+      .portrait::before { inset: .2rem -.4rem -.4rem .2rem; }
+      .label { font-size: .64rem; letter-spacing: .065em; gap: .4rem; }
+      .label::before { width: .85rem; }
+      h1 { font-size: clamp(2.45rem, 8.4vw, 3.6rem); margin: .5rem 0 .65rem; }
+      .institute { font-size: .88rem; }
+      .intro, .actions { grid-column: 1 / -1; margin: 0; }
+      .content { grid-template-columns: minmax(0, 1fr); }
+      .sidebar { padding: 0 0 1.6rem; border: 0; border-bottom: 1px solid var(--rule); }
+      .sidebar section + section { margin-top: 1.45rem; }
+      .sidebar h2 { margin-bottom: .55rem; }
+      footer .wrap { align-items: baseline; }
+      footer a { flex-shrink: 0; }
+    }
+    @media (max-width: 25rem) {
+      .brand .brand-name { display: none; }
+    }
+  </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main">Junhao Zhu</a><div class="links"><a href="#research">Research</a><a href="#publications">Publications</a><a href="mailto:52305902026@stu.ecnu.edu.cn">Contact</a></div></nav></header>
-<main id="main" class="wrap">
-<section class="hero" aria-labelledby="name"><div><p class="eyebrow">Robotics & Embodied AI</p><h1 id="name">Junhao Zhu</h1><p class="position">PhD Student<span>Software Engineering Institute<br>East China Normal University</span></p><p class="intro">I study robotics and embodied intelligence, with a focus on vision-language-action models and reinforcement learning for robotic manipulation.</p><div class="contacts"><a class="button primary" href="mailto:52305902026@stu.ecnu.edu.cn">Email me ↗</a><a class="button" href="https://github.com/tyzjbclg">GitHub ↗</a></div></div><div class="photo"><img class="portrait" src="portrait.png" alt="Portrait of Junhao Zhu" width="240" height="290" fetchpriority="high"></div></section>
-<section class="section" aria-labelledby="education-title"><h2 id="education-title">Education</h2><div class="education"><div><strong>East China Normal University</strong><p>PhD student · Software Engineering Institute</p></div><span class="date">Sept. 2025 — Present</span></div></section>
-<section id="research" class="section" aria-labelledby="research-title"><h2 id="research-title">Research interests</h2><div class="topics"><span class="topic">Robotics & Control</span><span class="topic">Embodied AI · VLA Models</span><span class="topic">Reinforcement Learning</span></div></section>
-<section id="publications" class="section" aria-labelledby="pub-title"><h2 id="pub-title">Publications</h2><article class="pub"><div class="pubmeta"><span class="venue">NeurIPS 2026</span><span class="status">ACCEPTED</span></div><h3>Phase-Adaptive Fusion: Spatio-Temporal Modulation for VLA Models</h3><p class="author"><strong>Junhao Zhu</strong> <span>· Second author</span></p><p class="abstract">Phase-Adaptive Fusion (PAF) is a lightweight plug-in for Vision-Language-Action models that addresses over-reliance on proprioceptive states. It combines language-guided spatial alignment with temporal phase estimation to dynamically strengthen visual features during alignment-critical stages, improving spatial grounding and robustness in robotic manipulation.</p></article></section>
-<section id="projects" class="section" aria-labelledby="projects-title"><h2 id="projects-title">Open Source Projects<br>& Contributions</h2><article class="pub"><h3>MobileOpenArm</h3><p class="author">Mobile Manipulation with Generalist Models and Dense VLA Policies</p><ul class="abstract" style="margin:0;padding-left:18px"><li><strong>Teleoperation and data collection.</strong> Designed VR-based and isomorphic teleoperation interfaces for OpenArm to collect robot demonstration data.</li><li><strong>Unified navigation and manipulation.</strong> Designed a unified framework combining a generalist model with dense Vision-Language-Action (VLA) policies. The generalist model navigates the mobile base to the target location, then activates the corresponding VLA policy for manipulation.</li><li><strong>Base offsets and geometric correction.</strong> Investigated a range of mobile-base offsets and developed a geometric fusion-based correction mechanism for frozen VLA policies to address the resulting spatial misalignment while keeping policy parameters fixed.</li></ul></article></section>
-<footer><span>Junhao Zhu · East China Normal University</span><a href="#main">Back to top ↑</a></footer>
-</main></body></html>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#main" aria-label="Junhao Zhu, home"><span class="monogram" aria-hidden="true">JZ</span><span class="brand-name">Junhao Zhu</span></a>
+      <div class="navlinks"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap profile">
+        <div class="profile-copy">
+          <div class="identity">
+            <p class="label">Robotics &amp; Embodied AI</p>
+            <h1 id="name">Junhao Zhu</h1>
+            <p class="position">PhD student at East China Normal University</p>
+            <p class="institute">Software Engineering Institute</p>
+          </div>
+          <p class="intro">I study robotics and embodied intelligence, with a focus on vision-language-action models and reinforcement learning for robotic manipulation.</p>
+          <div class="actions"><a class="email" href="mailto:52305902026@stu.ecnu.edu.cn">Email me</a><a href="https://github.com/tyzjbclg">GitHub <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <figure class="portrait">
+          <img src="portrait.png" alt="Junhao Zhu" width="1085" height="1449" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+    <div class="wrap content">
+      <div class="sidebar">
+        <section aria-labelledby="education-title">
+          <h2 id="education-title">Education</h2>
+          <strong class="school">East China Normal University</strong>
+          <p class="degree">PhD student<br>Software Engineering Institute</p>
+          <p class="date"><time datetime="2025-09">Sept. 2025</time> — Present</p>
+        </section>
+        <section id="research" aria-labelledby="research-title">
+          <h2 id="research-title">Research interests</h2>
+          <ul class="interests"><li>Robotics &amp; Control</li><li>Embodied AI · VLA Models</li><li>Reinforcement Learning</li></ul>
+        </section>
+      </div>
+      <div class="work">
+        <section id="publications" aria-labelledby="pub-title">
+          <h2 id="pub-title">Publications</h2>
+          <article class="paper">
+            <p class="paper-meta"><span class="venue">NeurIPS 2026</span><span>Accepted</span></p>
+            <h3>Phase-Adaptive Fusion: Spatio-Temporal Modulation for VLA Models</h3>
+            <p class="byline"><strong>Junhao Zhu</strong> · Second author</p>
+            <p class="abstract">Phase-Adaptive Fusion (PAF) is a lightweight plug-in for Vision-Language-Action models that addresses over-reliance on proprioceptive states. It combines language-guided spatial alignment with temporal phase estimation to dynamically strengthen visual features during alignment-critical stages, improving spatial grounding and robustness in robotic manipulation.</p>
+          </article>
+        </section>
+        <section id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">Open Source Projects &amp; Contributions</h2>
+          <article class="project">
+            <h3>MobileOpenArm</h3>
+            <p class="subtitle">Mobile Manipulation with Generalist Models and Dense VLA Policies</p>
+            <ul>
+              <li>
+                <strong>Teleoperation and data collection</strong>
+                <p>Designed VR-based and isomorphic teleoperation interfaces for OpenArm to collect robot demonstration data.</p>
+              </li>
+              <li>
+                <strong>Unified navigation and manipulation</strong>
+                <p>Designed a unified framework combining a generalist model with dense Vision-Language-Action (VLA) policies. The generalist model navigates the mobile base to the target location, then activates the corresponding VLA policy for manipulation.</p>
+              </li>
+              <li>
+                <strong>Base offsets and geometric correction</strong>
+                <p>Investigated a range of mobile-base offsets and developed a geometric fusion-based correction mechanism for frozen VLA policies to address the resulting spatial misalignment while keeping policy parameters fixed.</p>
+              </li>
+            </ul>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap"><span>Junhao Zhu · East China Normal University</span><a href="#main">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
