@@ -73,7 +73,8 @@ main { grid-column: 2; grid-row: 1 / 3; min-width: 0; }
 }
 figure { align-self: center; }
 .entry:has(details[open]) figure { align-self: start; padding-top: .35rem; }
-.poster, figure img, video { display: block; width: 100%; height: auto; }
+#projects .entry { grid-template-columns: 40% minmax(0, 1fr); }
+.poster, figure img { display: block; width: 100%; height: auto; }
 .poster { outline: 1px solid var(--line); }
 .poster:hover, .poster:focus-visible { outline: 2px solid var(--link); }
 figcaption { margin-top: .5rem; text-align: center; font-size: .76rem; }
@@ -122,6 +123,7 @@ footer a { flex-shrink: 0; }
   aside section, main section + section { margin-top: 1.15rem; padding-top: 1.05rem; }
   .entry { display: flex; flex-direction: column; gap: .85rem; }
   .entry figure, .entry:has(details[open]) figure { align-self: center; padding-top: 0; width: min(100%, 17rem); }
+  #projects figure { width: min(100%, 20rem); }
   .entry-text { width: 100%; }
   h3 { font-size: 1rem; }
   figcaption { font-size: .85rem; }

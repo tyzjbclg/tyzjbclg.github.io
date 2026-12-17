@@ -90,14 +90,10 @@
         <h2 id="projects-title">Open Source Projects &amp; Contributions</h2>
         <article class="entry" aria-labelledby="arm-title">
           <figure>
-            <video id="arm-demo" muted loop playsinline preload="none" width="768" height="432"
-                   poster="assets/mobile-openarm.webp?v=laundry" aria-label="AI-generated illustration of MobileOpenArm picking up clothes from a bed and placing them in a basket">
-              <source src="assets/mobile-openarm.mp4?v=laundry" type="video/mp4">
-              <img src="assets/mobile-openarm.webp?v=laundry" alt="MobileOpenArm lifting clothes from a bed">
-            </video>
+            <img id="arm-demo" src="assets/mobile-openarm-loop.gif" width="352" height="198"
+                 loading="eager" alt="MobileOpenArm picking up clothes from a bed and placing them in a basket">
             <figcaption>
-              AI-generated illustration<br>
-              <button type="button" aria-controls="arm-demo" hidden>Play</button>
+              <button type="button" aria-controls="arm-demo" hidden>Stop GIF</button>
               <a href="assets/mobile-openarm.gif" download="MobileOpenArm-laundry.gif">Download GIF</a>
             </figcaption>
           </figure>
@@ -124,20 +120,26 @@
     </footer>
   </div>
   <script>
-    const video = document.getElementById('arm-demo');
+    const demo = document.getElementById('arm-demo');
     const toggle = document.querySelector('button[aria-controls="arm-demo"]');
-    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const play = () => video.play().catch(() => { toggle.textContent = 'Play'; });
+    const original = document.querySelector('#projects a[download]').href;
+    const still = 'assets/mobile-openarm-still.gif';
+    let animation = demo.src;
 
-    if (video.canPlayType('video/mp4')) {
-      toggle.hidden = false;
-      video.addEventListener('play', () => { toggle.textContent = 'Pause'; });
-      video.addEventListener('pause', () => { toggle.textContent = 'Play'; });
-      video.addEventListener('error', () => { toggle.hidden = true; });
-      toggle.addEventListener('click', () => video.paused ? play() : video.pause());
-      motion.addEventListener('change', () => { if (motion.matches) video.pause(); });
-      if (!motion.matches) play();
+    function useOriginal() {
+      if (demo.src !== animation || animation === original) return;
+      animation = original;
+      demo.src = original;
     }
+
+    demo.addEventListener('error', useOriginal);
+    if (demo.complete && !demo.naturalWidth) useOriginal();
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      const playing = demo.src === animation;
+      demo.src = playing ? still : animation;
+      toggle.textContent = playing ? 'Play GIF' : 'Stop GIF';
+    });
   </script>
 </body>
 </html>
