@@ -78,6 +78,7 @@ figure { align-self: center; }
 .poster:hover, .poster:focus-visible { outline: 2px solid var(--link); }
 figcaption { margin-top: .5rem; text-align: center; font-size: .76rem; }
 button { font: inherit; border: 0; padding: .3rem .2rem; margin-block: -.3rem; background: none; }
+figcaption button:not([hidden]) + a { margin-left: .45rem; padding-left: .65rem; border-left: 1px solid var(--line); }
 .entry-text { font-size: .844rem; }
 .entry-text > p {
   border-top: 1px solid var(--line);
